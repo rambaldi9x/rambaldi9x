@@ -140,12 +140,6 @@ Xin chào, tôi là **Điền Văn Công** (`@rambaldi9x`) — **Software Engine
 
 ---
 
-## Nguồn Tham khảo Kiến trúc & System Design
-
-- **[donnemartin/system-design-primer](https://github.com/donnemartin/system-design-primer)** — Tài liệu tham khảo mã nguồn mở tổng hợp nền tảng thiết kế hệ thống quy mô lớn, sơ đồ kiến trúc trực quan (kèm file gốc `.graffle` chỉnh sửa/phóng to được), các case study end-to-end hoàn chỉnh (`twitter`, `pastebin`, `web_crawler`, `mint`, `social_graph`, `sales_rank`, `query_cache`, `scaling_aws`), bài tập thiết kế hướng đối tượng (OOD) và bộ thẻ Anki.
-
----
-
 ## Phạm vi Công việc & Hệ thống Thực tế
 
 *Phần lớn mã nguồn lõi, bản thiết kế kiến trúc và hệ thống production được triển khai trong môi trường riêng tư (private). Dưới đây là các nhóm bài toán và phạm vi kỹ thuật trọng tâm:*

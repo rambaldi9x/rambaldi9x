@@ -140,12 +140,6 @@ A snapshot of technologies based on production readiness and architectural fit:
 
 ---
 
-## Architecture & System Design Reference
-
-- **[donnemartin/system-design-primer](https://github.com/donnemartin/system-design-primer)** — Primary open-source reference covering scalable system design fundamentals, visual architecture diagrams (including editable `.graffle` sources), worked end-to-end case studies (`twitter`, `pastebin`, `web_crawler`, `mint`, `social_graph`, `sales_rank`, `query_cache`, `scaling_aws`), object-oriented design solutions, and Anki flash cards.
-
----
-
 ## Private & Production Engineering Scope
 
 *Most core engineering work, architecture blueprints, and production systems I build live in private environments. Below is the high-level scope of domains and problems I focus on:*
