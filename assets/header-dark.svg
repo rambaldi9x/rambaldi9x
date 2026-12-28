@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="230" viewBox="0 0 1200 230" role="img" aria-label="Dien Van Cong - Software Engineer and Solutions Architect">
+  <defs>
+    <linearGradient id="bg-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="55%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#172554"/>
+    </linearGradient>
+    <linearGradient id="accent-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+    <pattern id="grid-dark" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E293B" stroke-width="0.8"/>
+    </pattern>
+    <radialGradient id="glow-dark" cx="86%" cy="24%" r="42%">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#0284C7" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="1200" height="230" rx="14" fill="url(#bg-dark)"/>
+  <rect width="1200" height="230" rx="14" fill="url(#grid-dark)"/>
+  <rect width="1200" height="230" rx="14" fill="url(#glow-dark)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="228.5" rx="13.5" fill="none" stroke="#1E293B" stroke-width="1.5"/>
+
+  <!-- Top accent bar -->
+  <rect x="56" y="42" width="52" height="4" rx="2" fill="url(#accent-dark)"/>
+
+  <!-- Handle tag -->
+  <text x="120" y="48" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600" letter-spacing="1.2">@RAMBALDI9X</text>
+
+  <!-- Main name -->
+  <text x="56" y="110" fill="#F8FAFC" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="48" font-weight="700" letter-spacing="-0.8">Dien Van Cong</text>
+
+  <!-- Role subtitle -->
+  <text x="56" y="148" fill="#CBD5E1" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="400">Software Engineer  •  Solutions Architect  •  Backend &amp; Distributed Systems</text>
+
+  <!-- Minimal domain pills -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600">
+    <rect x="56" y="172" width="92" height="26" rx="6" fill="#1E293B" stroke="#334155" stroke-width="1"/>
+    <text x="102" y="189" text-anchor="middle" fill="#93C5FD">JAVA 21</text>
+
+    <rect x="160" y="172" width="128" height="26" rx="6" fill="#1E293B" stroke="#334155" stroke-width="1"/>
+    <text x="224" y="189" text-anchor="middle" fill="#86EFAC">SPRING BOOT</text>
+
+    <rect x="300" y="172" width="136" height="26" rx="6" fill="#1E293B" stroke="#334155" stroke-width="1"/>
+    <text x="368" y="189" text-anchor="middle" fill="#7DD3FC">EVENT-DRIVEN</text>
+
+    <rect x="448" y="172" width="132" height="26" rx="6" fill="#1E293B" stroke="#334155" stroke-width="1"/>
+    <text x="514" y="189" text-anchor="middle" fill="#C4B5FD">CLOUD NATIVE</text>
+  </g>
+
+  <!-- Subtle architectural node motif on right -->
+  <g opacity="0.52" stroke="#38BDF8" stroke-width="1.4" fill="none">
+    <line x1="940" y1="68" x2="1040" y2="52"/>
+    <line x1="940" y1="68" x2="1010" y2="122"/>
+    <line x1="1040" y1="52" x2="1128" y2="96"/>
+    <line x1="1010" y1="122" x2="1128" y2="96"/>
+    <line x1="1010" y1="122" x2="1084" y2="178"/>
+    <line x1="1128" y1="96" x2="1084" y2="178"/>
+    <line x1="940" y1="68" x2="912" y2="156"/>
+    <line x1="912" y1="156" x2="1010" y2="122"/>
+    <line x1="912" y1="156" x2="1084" y2="178"/>
+
+    <rect x="928" y="56" width="24" height="24" rx="5" fill="#0F172A"/>
+    <rect x="1028" y="40" width="24" height="24" rx="5" fill="#0F172A"/>
+    <rect x="998" y="110" width="24" height="24" rx="5" fill="#0F172A" stroke="#60A5FA" stroke-width="1.8"/>
+    <rect x="1116" y="84" width="24" height="24" rx="5" fill="#0F172A"/>
+    <rect x="900" y="144" width="24" height="24" rx="5" fill="#0F172A"/>
+    <rect x="1072" y="166" width="24" height="24" rx="5" fill="#0F172A"/>
+
+    <circle cx="940" cy="68" r="3" fill="#38BDF8" stroke="none"/>
+    <circle cx="1040" cy="52" r="3" fill="#38BDF8" stroke="none"/>
+    <circle cx="1010" cy="122" r="4" fill="#60A5FA" stroke="none"/>
+    <circle cx="1128" cy="96" r="3" fill="#38BDF8" stroke="none"/>
+    <circle cx="912" cy="156" r="3" fill="#38BDF8" stroke="none"/>
+    <circle cx="1084" cy="178" r="3" fill="#38BDF8" stroke="none"/>
+  </g>
+</svg>

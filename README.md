@@ -1,16 +1,26 @@
 <div align="center">
 
-<!-- Header Banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:0284C7&height=190&section=header&text=Dien%20Van%20Cong&fontSize=46&fontColor=F8FAFC&fontAlignY=38&desc=Software%20Engineer%20%7C%20Solutions%20Architect%20%7C%20Backend%20%26%20Distributed%20Systems&descSize=16&descColor=CBD5E1&descAlignY=62&animation=fadeIn" alt="Dien Van Cong Header Banner" />
+<!-- Self-hosted Theme-Aware Header Banner (zero external SVG failure risk) -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
+  <img width="100%" src="./assets/header-light.svg" alt="Dien Van Cong — Software Engineer & Solutions Architect" />
+</picture>
 
-<!-- Dynamic Typing Subtitle -->
+<br/>
+
+<!-- Theme-Aware Typing Subtitle -->
 <a href="https://github.com/rambaldi9x">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=1100&color=38BDF8&center=true&vCenter=true&width=720&lines=Software+Engineer+%26+Solutions+Architect;Java+%E2%80%A2+Spring+Boot+%E2%80%A2+Microservices+%E2%80%A2+Cloud;Backend+%26+Distributed+Systems+(Kafka+%E2%80%A2+Redis+%E2%80%A2+PostgreSQL);Designing+Scalable%2C+Secure+%26+Maintainable+Systems" alt="Typing SVG" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3200&pause=1100&color=38BDF8&center=true&vCenter=true&width=720&lines=Software+Engineer+%26+Solutions+Architect;Java+%E2%80%A2+Spring+Boot+%E2%80%A2+Microservices+%E2%80%A2+Cloud;Event-Driven+%26+Distributed+Systems+(Kafka+%E2%80%A2+Redis+%E2%80%A2+PostgreSQL);Designing+Scalable%2C+Resilient+%26+Secure+Systems" />
+    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3200&pause=1100&color=0369A1&center=true&vCenter=true&width=720&lines=Software+Engineer+%26+Solutions+Architect;Java+%E2%80%A2+Spring+Boot+%E2%80%A2+Microservices+%E2%80%A2+Cloud;Event-Driven+%26+Distributed+Systems+(Kafka+%E2%80%A2+Redis+%E2%80%A2+PostgreSQL);Designing+Scalable%2C+Resilient+%26+Secure+Systems" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3200&pause=1100&color=0369A1&center=true&vCenter=true&width=720&lines=Software+Engineer+%26+Solutions+Architect;Java+%E2%80%A2+Spring+Boot+%E2%80%A2+Microservices+%E2%80%A2+Cloud;Event-Driven+%26+Distributed+Systems+(Kafka+%E2%80%A2+Redis+%E2%80%A2+PostgreSQL);Designing+Scalable%2C+Resilient+%26+Secure+Systems" alt="Typing Subtitle" />
+  </picture>
 </a>
 
 <br/>
 
-<!-- Language Switcher & Profile Badges -->
+<!-- Language Switcher & Minimal Profile Metadata -->
 <p>
   <a href="./README.md"><img src="https://img.shields.io/badge/Language-English-0284C7?style=flat-square&logo=googletranslate&logoColor=white" alt="English" /></a>
   <a href="./README.vi.md"><img src="https://img.shields.io/badge/Ng%C3%B4n%20ng%E1%BB%AF-Ti%E1%BA%BFng%20Vi%E1%BB%87t-1E293B?style=flat-square&logo=googletranslate&logoColor=white" alt="Tiếng Việt" /></a>
@@ -22,28 +32,65 @@
 
 ---
 
-## 👨‍💻 About Me
+## About Me
 
-I am **Dien Van Cong** (`@rambaldi9x`), a **Software Engineer & Solutions Architect** focused on building reliable backend services, event-driven systems, and containerized full-stack platforms centered on the **Java / Spring Boot** ecosystem.
+I am **Dien Van Cong** (`@rambaldi9x`), a **Software Engineer & Solutions Architect** specializing in backend platforms, distributed event-driven systems, and containerized full-stack delivery centered on the **Java / Spring Boot** ecosystem.
 
-- 🏛️ **Architecture Focus:** Clean Architecture, Domain-Driven Design (DDD), RESTful APIs, Microservices, Event-Driven Systems, and Security-by-Design.
-- ⚙️ **Core Engineering:** Java 21, Spring Boot 3, PostgreSQL, Redis, Apache Kafka (KRaft), Docker, Nginx, Python automation, and modern SPA frontends.
-- 🎯 **Certification Focus:** Actively preparing for **Oracle Java SE** and **Google for Education / Gemini** certifications.
-- 🔭 **Currently Building:** Scalable aviation management tooling, AI-assisted multilingual bots/mini apps, and structured certification study platforms.
+> *"Simplicity is a prerequisite for reliability."* — I focus on turning complex domain requirements into clear boundaries, resilient architectures, and maintainable software that scales with teams.
+
+- **Architecture Focus:** Clean Architecture, Domain-Driven Design (DDD), Modular Monolith → Microservices, Event-Driven Systems, and Security-by-Design.
+- **Core Stack:** Java 21, Spring Boot 3, PostgreSQL, Redis, Apache Kafka (KRaft), Docker, Nginx, Kubernetes, Python, and modern SPA frontends.
+- **Governance & Standards:** Architecture Decision Records (ADRs), RFC reviews, OpenAPI contracts, threat modeling, and automated CI/CD pipelines.
 
 ---
 
-## 🧭 Engineering & Architecture Pillars
+## Engineering Principles
+
+- **Simplicity Over Accidental Complexity:** Favor modular, well-bounded designs before introducing distributed overhead; split services along true domain seams.
+- **Resilience & Failure Isolation:** Design assuming partial failures—apply timeouts, retries with backoff, circuit breakers, bulkheads, and graceful degradation.
+- **Evolutionary Architecture:** Keep data ownership explicit, contracts backward-compatible, and modules decoupled so systems can evolve safely as business needs change.
+- **Security & Operability by Design:** Enforce least privilege, strong auth/signing, structured logging, metrics, and health checks from day one—never as an afterthought.
+- **Evidence-Based Trade-offs:** Evaluate consistency, latency (p95/p99), throughput, cost, and team cognitive load explicitly in every design decision.
+
+---
+
+## Core Capabilities
 
 | Software Engineering | Solutions & System Architecture | Cloud, Security & DevOps |
 | :--- | :--- | :--- |
-| Clean, testable, maintainable Java & Python codebases | Distributed locking, async messaging, and 3NF data modeling | Multi-container Docker orchestration & reverse proxies |
-| MVC, Layered, and Modular Monolith → Microservices | Idempotency, fault isolation, caching & rate-limiting strategies | JWT auth, HMAC-SHA256 signing, RBAC & OWASP hygiene |
-| API design, OpenAPI documentation & CI-friendly builds | Trade-off analysis across consistency, latency & operability | Linux-first deployments, webhook/polling cloud runners |
+| Clean, testable, maintainable Java & Python services | Distributed locking, async messaging & 3NF data modeling | Container orchestration (Docker, Kubernetes) & Nginx edge |
+| Layered, Hexagonal, MVC & Modular Monolith patterns | Idempotency, fault isolation, caching & rate-limiting design | JWT, OAuth2/RBAC, HMAC-SHA256 signing & OWASP hygiene |
+| Contract-first REST/gRPC APIs & CI-friendly builds | Cross-cutting trade-off analysis & ADR/RFC documentation | Linux-first operations, GitHub Actions & automated delivery |
 
 ---
 
-## 🛠️ Tech Stack
+## Quality Attributes & Architecture Standards
+
+| Quality Attribute | Standard Practices & Patterns |
+| :--- | :--- |
+| **Availability & Resilience** | Health probes, circuit breakers, exponential backoff, graceful shutdown, stateless scaling |
+| **Performance & Scalability** | Read-through/write-through caching (Redis), connection pooling, indexing, async event offloading |
+| **Consistency & Integrity** | ACID transactions, transactional outbox, idempotency keys, distributed locks (`SET NX EX`), audit trails |
+| **Security & Trust** | Zero-trust boundaries, RBAC, HMAC payload signing, parameterized queries, secrets externalization |
+| **Observability & Operations** | Structured logs, correlation IDs, distributed tracing readiness, clear SLIs/SLOs & runbooks |
+| **Maintainability & Governance** | Clean/Hexagonal boundaries, OpenAPI specs, ADRs/RFCs, automated linting & reproducible container builds |
+
+---
+
+## Tech Radar
+
+A snapshot of technologies based on production readiness and architectural fit:
+
+| Ring | Technologies & Practices |
+| :--- | :--- |
+| **Adopt** | Java 21 · Spring Boot 3 · Spring Security · PostgreSQL · Redis · Apache Kafka (KRaft) · Docker · Nginx · GitHub Actions · REST/OpenAPI |
+| **Trial** | Kubernetes · gRPC · OpenTelemetry · Modular Monolith frameworks · AI-assisted multilingual & workflow tooling |
+| **Assess** | GraalVM Native Image · Virtual Threads at scale · Service Mesh (Istio/Linkerd) · Multi-region active-active patterns |
+| **Hold** | Tightly coupled shared-database microservices · Big-bang rewrites without incremental strangler boundaries |
+
+---
+
+## Tech Stack
 
 <div align="center">
 
@@ -93,104 +140,40 @@ I am **Dien Van Cong** (`@rambaldi9x`), a **Software Engineer & Solutions Archit
 
 ---
 
-## 🏗️ Reference System Architecture
+## Private & Production Engineering Scope
 
-A typical architecture pattern reflected in my recent backend and full-stack projects (e.g., **SmartSky SAMS v3.0**):
+*Most core engineering work, architecture blueprints, and production systems I build live in private environments. Below is the high-level scope of domains and problems I focus on:*
 
-```mermaid
-flowchart LR
-    subgraph Clients["Client Layer"]
-        SPA["React / Angular SPA"]
-        BOT["Telegram Mini App / Bot"]
-    end
-
-    subgraph Edge["Edge & Gateway"]
-        NGINX["Nginx Reverse Proxy\nTLS • Rate Limit • /api/v1"]
-    end
-
-    subgraph App["Application Layer"]
-        API["Spring Boot 3 Core\n(Java 21 • JWT • HMAC)"]
-        PY["Python Bot Service\n(Webhook / Async Worker)"]
-    end
-
-    subgraph Data["Data & Event Backbone"]
-        PG[("PostgreSQL 16\n3NF • Audit Log")]
-        RD[("Redis 7\nDistributed Locks & TTL")]
-        KF[["Apache Kafka 3.8\nKRaft Event Streams"]]
-    end
-
-    SPA --> NGINX
-    BOT --> PY
-    NGINX --> API
-    PY --> API
-    API --> PG
-    API --> RD
-    API --> KF
-    KF --> API
-```
+- **Backend & API Platforms:** Designing versioned REST/gRPC services, transactional workflows, and high-integrity relational data models (3NF, indexing, auditability).
+- **Distributed & Event-Driven Workflows:** Decoupling critical paths with asynchronous event streaming, distributed locking, idempotent consumers, and dead-letter handling.
+- **Identity, Security & Trust Boundaries:** Implementing JWT/RBAC authorization, cryptographic request signing (HMAC-SHA256), rate limiting, and secure reverse-proxy topologies.
+- **Containerized Delivery & Operations:** Building reproducible multi-service Docker stacks, automated CI/CD workflows, and resilient cloud webhook/service deployments.
 
 ---
 
-## 🚀 Featured Projects
+## Certifications & Continuous Learning
 
-| Project | Stack | Architectural Highlights |
-| :--- | :--- | :--- |
-| **[SmartSky](https://github.com/rambaldi9x/SmartSky)** | `Java 21` `Spring Boot 3` `PostgreSQL 16` `Redis 7` `Kafka 3.8` `React 18` `Docker` | Containerized 5-service **Smart Aviation Management System (SAMS v3.0)** with distributed Redis seat locking (`SET NX EX`), 4-topic Kafka KRaft event streaming, HMAC-SHA256 signing, JWT RBAC, 15-table 3NF schema, and Nginx gateway. |
-| **[milo-dich-thuat](https://github.com/rambaldi9x/milo-dich-thuat)** | `Python` `Telegram Bot API` `Mini App` `HMAC-SHA256` `Docker` | Trilingual (**VI / EN / ZH**) TeleWeb chatbot & Telegram Mini App with grammar correction, Pinyin annotation, on-demand TTS pronunciation, voice input, inline mode, and cloud webhook/polling deployment. |
-| **[greenmart](https://github.com/rambaldi9x/greenmart)** | `Java EE` `Servlet` `JSP/JSTL` `Hibernate` `MySQL` | Organic e-commerce platform built on strict server-side **MVC architecture** (zero client-side JS), URL-safe category slug routing, `HttpSession` cart/auth flows, and global UTF-8 request filtering. |
-| **[gg-edu-cert-hub](https://github.com/rambaldi9x/gg-edu-cert-hub)** | `HTML` `JavaScript` `Static Tooling` | Structured **Google for Education & Gemini Certification Hub** with 6 standalone certification tracks, bilingual EN–VI explanations, offline exam simulators, and a 14-day study roadmap. |
-| **[QuizzBackend](https://github.com/rambaldi9x/QuizzBackend)** + **[QuizzFontEnd](https://github.com/rambaldi9x/QuizzFontEnd)** | `Java` `Gradle` `Angular 12` `TypeScript` | Decoupled full-stack quiz & assessment application pairing a RESTful Java backend API with an Angular SPA client. |
-| **[Haste-Social-Network-Back](https://github.com/rambaldi9x/Haste-Social-Network-Back)** | `Java` `Gradle` `REST API` | Backend service for a social networking platform focused on modular Java architecture and API integration. |
+- **Oracle Certified Professional: Java SE** — Active preparation (`1Z0-829` / `1Z0-830` / `1Z0-831`)
+- **Google for Education & Gemini Certifications** — Structured certification study & AI tooling track
+- **System Design & Cloud-Native Architecture** — Ongoing practice across microservices, event streaming, container orchestration & distributed reliability
 
 ---
 
-## 🎯 Certifications & Study Tracks
-
-- **Oracle Certified Professional: Java SE** — Active exam prep (`1Z0-829` / `1Z0-830` / `1Z0-831`)
-- **Google for Education & Gemini Certifications** — Structured 14-day exam hub & practice bank
-- **System Design & Microservices** — Curated labs covering Spring Cloud, Kafka, gRPC, Docker, Kubernetes & GCP
-
----
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<a href="https://github.com/rambaldi9x">
-  <img height="168" src="https://github-readme-stats.vercel.app/api?username=rambaldi9x&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0F172A&title_color=38BDF8&icon_color=38BDF8&text_color=E2E8F0&rank_icon=github" alt="rambaldi9x GitHub Stats" />
-</a>
-<a href="https://github.com/rambaldi9x">
-  <img height="168" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rambaldi9x&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0F172A&title_color=38BDF8&text_color=E2E8F0" alt="Top Languages" />
-</a>
-
-<br/>
-
-<a href="https://github.com/rambaldi9x">
-  <img src="https://streak-stats.demolab.com?user=rambaldi9x&theme=tokyonight&hide_border=true&background=0F172A&ring=38BDF8&fire=0284C7&currStreakLabel=38BDF8&sideLabels=CBD5E1&dates=94A3B8" alt="GitHub Streak" />
-</a>
-
-</div>
-
----
-
-## 🐍 Contribution Activity
+## Contribution Activity
 
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rambaldi9x/rambaldi9x/output/github-contribution-grid-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rambaldi9x/rambaldi9x/output/github-contribution-grid-snake.svg" />
-    <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/rambaldi9x/rambaldi9x/output/github-contribution-grid-snake-dark.svg" />
+    <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/rambaldi9x/rambaldi9x/output/github-contribution-grid-snake.svg" />
   </picture>
 </div>
 
 ---
 
-## 🤝 Connect & Collaborate
-
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-rambaldi9x-0F172A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rambaldi9x)
-<!-- Uncomment & replace once you add your links:
+<!-- Uncomment & replace once you want public contact links:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR-HANDLE)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-0284C7?style=for-the-badge&logo=googlechrome&logoColor=white)](https://YOUR-DOMAIN.com)
 [![Email](https://img.shields.io/badge/Email-Contact-1E3A8A?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR-EMAIL)

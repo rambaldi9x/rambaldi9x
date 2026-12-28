@@ -1,16 +1,26 @@
 <div align="center">
 
-<!-- Header Banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:0284C7&height=190&section=header&text=Dien%20Van%20Cong&fontSize=46&fontColor=F8FAFC&fontAlignY=38&desc=Software%20Engineer%20%7C%20Solutions%20Architect%20%7C%20Backend%20%26%20Distributed%20Systems&descSize=16&descColor=CBD5E1&descAlignY=62&animation=fadeIn" alt="Dien Van Cong Header Banner" />
+<!-- Banner SVG tự host, hỗ trợ Light/Dark mode (không phụ thuộc dịch vụ ngoài) -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
+  <img width="100%" src="./assets/header-light.svg" alt="Dien Van Cong — Software Engineer & Solutions Architect" />
+</picture>
 
-<!-- Dynamic Typing Subtitle -->
+<br/>
+
+<!-- Phụ đề động tương thích Light/Dark mode -->
 <a href="https://github.com/rambaldi9x">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=1100&color=38BDF8&center=true&vCenter=true&width=720&lines=Software+Engineer+%26+Solutions+Architect;Java+%E2%80%A2+Spring+Boot+%E2%80%A2+Microservices+%E2%80%A2+Cloud;Backend+%26+Distributed+Systems+(Kafka+%E2%80%A2+Redis+%E2%80%A2+PostgreSQL);Thi%E1%BA%BFt+k%E1%BA%BF+h%E1%BB%87+th%E1%BB%91ng+m%E1%BB%9F+r%E1%BB%99ng%2C+an+to%C3%A0n+%26+d%E1%BB%85+b%E1%BA%A3o+tr%C3%AC" alt="Typing SVG" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3200&pause=1100&color=38BDF8&center=true&vCenter=true&width=720&lines=Software+Engineer+%26+Solutions+Architect;Java+%E2%80%A2+Spring+Boot+%E2%80%A2+Microservices+%E2%80%A2+Cloud;Event-Driven+%26+Distributed+Systems+(Kafka+%E2%80%A2+Redis+%E2%80%A2+PostgreSQL);Thi%E1%BA%BFt+k%E1%BA%BF+h%E1%BB%87+th%E1%BB%91ng+m%E1%BB%9F+r%E1%BB%99ng%2C+b%E1%BB%81n+v%E1%BB%AFng+%26+an+to%C3%A0n" />
+    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3200&pause=1100&color=0369A1&center=true&vCenter=true&width=720&lines=Software+Engineer+%26+Solutions+Architect;Java+%E2%80%A2+Spring+Boot+%E2%80%A2+Microservices+%E2%80%A2+Cloud;Event-Driven+%26+Distributed+Systems+(Kafka+%E2%80%A2+Redis+%E2%80%A2+PostgreSQL);Thi%E1%BA%BFt+k%E1%BA%BF+h%E1%BB%87+th%E1%BB%91ng+m%E1%BB%9F+r%E1%BB%99ng%2C+b%E1%BB%81n+v%E1%BB%AFng+%26+an+to%C3%A0n" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3200&pause=1100&color=0369A1&center=true&vCenter=true&width=720&lines=Software+Engineer+%26+Solutions+Architect;Java+%E2%80%A2+Spring+Boot+%E2%80%A2+Microservices+%E2%80%A2+Cloud;Event-Driven+%26+Distributed+Systems+(Kafka+%E2%80%A2+Redis+%E2%80%A2+PostgreSQL);Thi%E1%BA%BFt+k%E1%BA%BF+h%E1%BB%87+th%E1%BB%91ng+m%E1%BB%9F+r%E1%BB%99ng%2C+b%E1%BB%81n+v%E1%BB%AFng+%26+an+to%C3%A0n" alt="Phụ đề động" />
+  </picture>
 </a>
 
 <br/>
 
-<!-- Language Switcher & Profile Badges -->
+<!-- Chuyển đổi ngôn ngữ & Thông tin tối giản -->
 <p>
   <a href="./README.md"><img src="https://img.shields.io/badge/Language-English-1E293B?style=flat-square&logo=googletranslate&logoColor=white" alt="English" /></a>
   <a href="./README.vi.md"><img src="https://img.shields.io/badge/Ng%C3%B4n%20ng%E1%BB%AF-Ti%E1%BA%BFng%20Vi%E1%BB%87t-0284C7?style=flat-square&logo=googletranslate&logoColor=white" alt="Tiếng Việt" /></a>
@@ -22,28 +32,65 @@
 
 ---
 
-## 👨‍💻 Giới thiệu
+## Giới thiệu
 
-Xin chào, tôi là **Điền Văn Công** (`@rambaldi9x`) — **Software Engineer & Solutions Architect**, tập trung thiết kế và xây dựng các hệ thống Backend, kiến trúc hướng sự kiện (Event-Driven) và nền tảng Full-Stack đóng gói bằng container xoay quanh hệ sinh thái **Java / Spring Boot**.
+Xin chào, tôi là **Điền Văn Công** (`@rambaldi9x`) — **Software Engineer & Solutions Architect**, chuyên sâu về nền tảng Backend, hệ thống phân tán hướng sự kiện (Event-Driven) và triển khai Full-Stack đóng gói bằng container xoay quanh hệ sinh thái **Java / Spring Boot**.
 
-- 🏛️ **Định hướng kiến trúc:** Clean Architecture, Domain-Driven Design (DDD), RESTful API, Microservices, Event-Driven Systems và Security-by-Design.
-- ⚙️ **Công nghệ trọng tâm:** Java 21, Spring Boot 3, PostgreSQL, Redis, Apache Kafka (KRaft), Docker, Nginx, tự động hóa bằng Python và SPA hiện đại.
-- 🎯 **Định hướng chứng chỉ:** Đang ôn tập chứng chỉ **Oracle Java SE** và **Google for Education / Gemini**.
-- 🔭 **Đang xây dựng:** Hệ thống quản lý hàng không thông minh, bot/mini app dịch thuật đa ngôn ngữ hỗ trợ AI và nền tảng ôn thi chứng chỉ offline.
+> *"Sự đơn giản là điều kiện tiên quyết của độ tin cậy."* — Tập trung chuyển hóa các yêu cầu nghiệp vụ phức tạp thành ranh giới rõ ràng, kiến trúc bền vững và mã nguồn dễ bảo trì, mở rộng cùng đội ngũ.
+
+- **Định hướng kiến trúc:** Clean Architecture, Domain-Driven Design (DDD), Modular Monolith → Microservices, Event-Driven Systems và Security-by-Design.
+- **Hệ công nghệ cốt lõi:** Java 21, Spring Boot 3, PostgreSQL, Redis, Apache Kafka (KRaft), Docker, Nginx, Kubernetes, Python và các SPA hiện đại.
+- **Quản trị & Chuẩn mực:** Architecture Decision Records (ADRs), phản biện RFC, hợp đồng OpenAPI, mô hình hóa mối đe dọa (threat modeling) và pipeline CI/CD tự động.
 
 ---
 
-## 🧭 Trụ cột Kỹ thuật & Kiến trúc
+## Nguyên tắc Kỹ thuật
+
+- **Ưu tiên sự đơn giản trước độ phức tạp phát sinh:** Thiết kế module hóa, rõ ranh giới trước khi phân tán hệ thống; chỉ tách service theo đúng ranh giới nghiệp vụ thực sự.
+- **Bền vững & Cô lập lỗi:** Luôn giả định lỗi cục bộ có thể xảy ra — áp dụng timeout, retry có backoff, circuit breaker, bulkhead và cơ chế suy giảm mềm (graceful degradation).
+- **Kiến trúc Tiến hóa:** Quy định rõ quyền sở hữu dữ liệu, đảm bảo tương thích ngược cho hợp đồng API/event và giảm khớp nối để hệ thống thay đổi an toàn theo nghiệp vụ.
+- **Bảo mật & Vận hành ngay từ đầu:** Áp dụng đặc quyền tối thiểu, xác thực/ký số chặt chẽ, structured logging, metrics và health check từ ngày đầu tiên — không làm chắp vá về sau.
+- **Ra quyết định dựa trên dữ liệu & đánh đổi:** Cân nhắc rõ ràng giữa tính nhất quán, độ trễ (p95/p99), thông lượng, chi phí và tải nhận thức của đội ngũ trong từng thiết kế.
+
+---
+
+## Năng lực Cốt lõi
 
 | Kỹ thuật Phần mềm (SE) | Kiến trúc Giải pháp (SA) | Cloud, Bảo mật & DevOps |
 | :--- | :--- | :--- |
-| Codebase Java & Python sạch, rõ ràng, dễ kiểm thử & bảo trì | Khóa phân tán (Redis), messaging bất đồng bộ (Kafka) & thiết kế CSDL 3NF | Điều phối đa container bằng Docker & reverse proxy Nginx |
-| Mô hình MVC, Layered, Modular Monolith → Microservices | Đảm bảo idempotency, cô lập lỗi, chiến lược cache & rate-limit | Xác thực JWT, ký số HMAC-SHA256, phân quyền RBAC & vệ sinh bảo mật OWASP |
-| Thiết kế API chuẩn, tài liệu OpenAPI & build thân thiện CI | Phân tích đánh đổi giữa tính nhất quán, độ trễ & khả năng vận hành | Triển khai Cloud/Linux linh hoạt (Webhook, Polling, Container) |
+| Dịch vụ Java & Python sạch, rõ ràng, dễ kiểm thử & bảo trì | Khóa phân tán, messaging bất đồng bộ & thiết kế CSDL 3NF | Điều phối container (Docker, Kubernetes) & edge proxy Nginx |
+| Mô hình Layered, Hexagonal, MVC & Modular Monolith | Idempotency, cô lập lỗi, chiến lược cache & rate-limit | JWT, OAuth2/RBAC, ký số HMAC-SHA256 & vệ sinh OWASP |
+| Thiết kế API hướng hợp đồng (REST/gRPC) & build CI | Phân tích đánh đổi kiến trúc & tài liệu hóa ADR/RFC | Vận hành Linux-first, GitHub Actions & triển khai tự động |
 
 ---
 
-## 🛠️ Công nghệ sử dụng
+## Thuộc tính Chất lượng & Chuẩn mực Kiến trúc
+
+| Thuộc tính chất lượng | Thực hành & Mẫu kiến trúc áp dụng |
+| :--- | :--- |
+| **Độ sẵn sàng & Bền vững** | Health probes, circuit breaker, exponential backoff, graceful shutdown, mở rộng stateless |
+| **Hiệu năng & Mở rộng** | Cache Redis (read/write-through), connection pooling, tối ưu index, tách tác vụ bất đồng bộ |
+| **Tính nhất quán & Toàn vẹn** | Giao dịch ACID, transactional outbox, idempotency key, khóa phân tán (`SET NX EX`), audit trail |
+| **Bảo mật & Ranh giới tin cậy** | Zero-trust boundary, RBAC, ký số HMAC payload, truy vấn tham số hóa, tách biệt secrets |
+| **Quan sát & Vận hành** | Structured logs, correlation ID, sẵn sàng distributed tracing, định nghĩa SLI/SLO & runbook |
+| **Bảo trì & Quản trị** | Ranh giới Clean/Hexagonal, đặc tả OpenAPI, ADR/RFC, lint tự động & build container tái lập được |
+
+---
+
+## Radar Công nghệ
+
+Đánh giá nhanh mức độ sẵn sàng cho production và độ phù hợp kiến trúc:
+
+| Vòng | Công nghệ & Thực hành |
+| :--- | :--- |
+| **Adopt** | Java 21 · Spring Boot 3 · Spring Security · PostgreSQL · Redis · Apache Kafka (KRaft) · Docker · Nginx · GitHub Actions · REST/OpenAPI |
+| **Trial** | Kubernetes · gRPC · OpenTelemetry · Framework Modular Monolith · Công cụ tự động hóa & đa ngôn ngữ hỗ trợ AI |
+| **Assess** | GraalVM Native Image · Virtual Threads quy mô lớn · Service Mesh (Istio/Linkerd) · Mô hình multi-region active-active |
+| **Hold** | Microservices dùng chung CSDL gắn chặt · Viết lại toàn bộ ("big-bang rewrite") thiếu lộ trình strangler từng bước |
+
+---
+
+## Công nghệ sử dụng
 
 <div align="center">
 
@@ -93,104 +140,40 @@ Xin chào, tôi là **Điền Văn Công** (`@rambaldi9x`) — **Software Engine
 
 ---
 
-## 🏗️ Sơ đồ Kiến trúc Tham chiếu
+## Phạm vi Công việc & Hệ thống Thực tế
 
-Mẫu kiến trúc tiêu biểu được áp dụng trong các dự án gần đây (ví dụ: **SmartSky SAMS v3.0**):
+*Phần lớn mã nguồn lõi, bản thiết kế kiến trúc và hệ thống production được triển khai trong môi trường riêng tư (private). Dưới đây là các nhóm bài toán và phạm vi kỹ thuật trọng tâm:*
 
-```mermaid
-flowchart LR
-    subgraph Clients["Tầng Giao diện"]
-        SPA["React / Angular SPA"]
-        BOT["Telegram Mini App / Bot"]
-    end
-
-    subgraph Edge["Gateway & Bảo vệ"]
-        NGINX["Nginx Reverse Proxy\nTLS • Rate Limit • /api/v1"]
-    end
-
-    subgraph App["Tầng Ứng dụng"]
-        API["Spring Boot 3 Core\n(Java 21 • JWT • HMAC)"]
-        PY["Python Bot Service\n(Webhook / Async Worker)"]
-    end
-
-    subgraph Data["Dữ liệu & Event Backbone"]
-        PG[("PostgreSQL 16\n3NF • Audit Log")]
-        RD[("Redis 7\nDistributed Locks & TTL")]
-        KF[["Apache Kafka 3.8\nKRaft Event Streams"]]
-    end
-
-    SPA --> NGINX
-    BOT --> PY
-    NGINX --> API
-    PY --> API
-    API --> PG
-    API --> RD
-    API --> KF
-    KF --> API
-```
+- **Nền tảng Backend & API:** Thiết kế dịch vụ REST/gRPC có versioning, luồng giao dịch an toàn và mô hình dữ liệu quan hệ toàn vẹn (3NF, indexing, audit log).
+- **Hệ thống Phân tán & Hướng sự kiện:** Tách đường xử lý trọng yếu bằng event streaming bất đồng bộ, khóa phân tán, consumer idempotent và xử lý dead-letter.
+- **Định danh, Bảo mật & Ranh giới tin cậy:** Triển khai xác thực JWT/RBAC, ký số HMAC-SHA256, rate-limit và kiến trúc reverse-proxy an toàn.
+- **Đóng gói Container & Vận hành Cloud:** Xây dựng hạ tầng Docker đa dịch vụ tái lập được, pipeline CI/CD tự động và triển khai dịch vụ/webhook cloud bền vững.
 
 ---
 
-## 🚀 Dự án Nổi bật
-
-| Dự án | Công nghệ | Điểm nhấn kiến trúc |
-| :--- | :--- | :--- |
-| **[SmartSky](https://github.com/rambaldi9x/SmartSky)** | `Java 21` `Spring Boot 3` `PostgreSQL 16` `Redis 7` `Kafka 3.8` `React 18` `Docker` | Hệ thống **Quản lý & Điều hành Hàng không Thông minh (SAMS v3.0)** đóng gói 5 dịch vụ container với khóa ghế phân tán Redis (`SET NX EX`), Kafka KRaft 4 topic, ký số HMAC-SHA256, JWT RBAC, 15 bảng 3NF và Nginx gateway. |
-| **[milo-dich-thuat](https://github.com/rambaldi9x/milo-dich-thuat)** | `Python` `Telegram Bot API` `Mini App` `HMAC-SHA256` `Docker` | Chatbot TeleWeb & Telegram Mini App dịch 3 ngôn ngữ (**Việt / Anh / Trung**), sửa lỗi ngữ pháp, phiên âm Pinyin, phát âm TTS theo yêu cầu, nhận diện giọng nói, inline mode và triển khai Cloud Webhook/Polling. |
-| **[greenmart](https://github.com/rambaldi9x/greenmart)** | `Java EE` `Servlet` `JSP/JSTL` `Hibernate` `MySQL` | Website thương mại điện tử thực phẩm sạch theo mô hình **MVC thuần Backend** (không dùng JS phía client), định tuyến category slug an toàn URL, giỏ hàng/xác thực `HttpSession` và bộ lọc UTF-8 toàn cục. |
-| **[gg-edu-cert-hub](https://github.com/rambaldi9x/gg-edu-cert-hub)** | `HTML` `JavaScript` `Static Tooling` | Trung tâm ôn tập chứng chỉ **Google for Education & Gemini** gồm 6 thư mục chứng chỉ độc lập, giải thích song ngữ Anh–Việt, công cụ thi thử offline và lộ trình 14 ngày. |
-| **[QuizzBackend](https://github.com/rambaldi9x/QuizzBackend)** + **[QuizzFontEnd](https://github.com/rambaldi9x/QuizzFontEnd)** | `Java` `Gradle` `Angular 12` `TypeScript` | Ứng dụng thi trắc nghiệm Full-Stack tách biệt rõ ràng giữa REST API backend bằng Java và giao diện SPA bằng Angular. |
-| **[Haste-Social-Network-Back](https://github.com/rambaldi9x/Haste-Social-Network-Back)** | `Java` `Gradle` `REST API` | Dịch vụ Backend mạng xã hội theo kiến trúc Java module hóa và tích hợp API. |
-
----
-
-## 🎯 Chứng chỉ & Lộ trình Học tập
+## Chứng chỉ & Lộ trình Học tập
 
 - **Oracle Certified Professional: Java SE** — Đang ôn tập (`1Z0-829` / `1Z0-830` / `1Z0-831`)
-- **Google for Education & Gemini Certifications** — Lộ trình 14 ngày & ngân hàng đề luyện tập
-- **System Design & Microservices** — Lab tổng hợp về Spring Cloud, Kafka, gRPC, Docker, Kubernetes & GCP
+- **Google for Education & Gemini Certifications** — Lộ trình ôn tập chứng chỉ & ứng dụng công cụ AI
+- **System Design & Cloud-Native Architecture** — Thực hành chuyên sâu về microservices, event streaming, điều phối container & độ tin cậy hệ thống phân tán
 
 ---
 
-## 📊 Thống kê GitHub
-
-<div align="center">
-
-<a href="https://github.com/rambaldi9x">
-  <img height="168" src="https://github-readme-stats.vercel.app/api?username=rambaldi9x&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0F172A&title_color=38BDF8&icon_color=38BDF8&text_color=E2E8F0&rank_icon=github" alt="Thống kê GitHub rambaldi9x" />
-</a>
-<a href="https://github.com/rambaldi9x">
-  <img height="168" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rambaldi9x&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0F172A&title_color=38BDF8&text_color=E2E8F0" alt="Ngôn ngữ nổi bật" />
-</a>
-
-<br/>
-
-<a href="https://github.com/rambaldi9x">
-  <img src="https://streak-stats.demolab.com?user=rambaldi9x&theme=tokyonight&hide_border=true&background=0F172A&ring=38BDF8&fire=0284C7&currStreakLabel=38BDF8&sideLabels=CBD5E1&dates=94A3B8" alt="Chuỗi đóng góp GitHub" />
-</a>
-
-</div>
-
----
-
-## 🐍 Biểu đồ Đóng góp
+## Biểu đồ Đóng góp
 
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rambaldi9x/rambaldi9x/output/github-contribution-grid-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rambaldi9x/rambaldi9x/output/github-contribution-grid-snake.svg" />
-    <img alt="Biểu đồ rắn đóng góp GitHub" src="https://raw.githubusercontent.com/rambaldi9x/rambaldi9x/output/github-contribution-grid-snake-dark.svg" />
+    <img alt="Biểu đồ rắn đóng góp GitHub" src="https://raw.githubusercontent.com/rambaldi9x/rambaldi9x/output/github-contribution-grid-snake.svg" />
   </picture>
 </div>
 
 ---
 
-## 🤝 Kết nối & Hợp tác
-
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-rambaldi9x-0F172A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rambaldi9x)
-<!-- Bỏ chú thích & điền link thật khi bạn sẵn sàng:
+<!-- Bỏ chú thích & điền link thật khi bạn muốn công khai kênh liên hệ:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR-HANDLE)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-0284C7?style=for-the-badge&logo=googlechrome&logoColor=white)](https://YOUR-DOMAIN.com)
 [![Email](https://img.shields.io/badge/Email-Contact-1E3A8A?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR-EMAIL)
