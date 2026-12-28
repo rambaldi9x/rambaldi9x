@@ -140,35 +140,9 @@ A snapshot of technologies based on production readiness and architectural fit:
 
 ---
 
-## Architecture & System Design References
+## Architecture & System Design Reference
 
-*Curated real-world platforms, interactive/zoomable diagram canvases, and official cloud reference architecture centers (no fabricated diagrams — all links open directly on the original platforms):*
-
-### Interactive & Zoomable Architecture Platforms
-
-| Platform | What You Can View & Zoom |
-| :--- | :--- |
-| **[Eraser.io — Examples](https://www.eraser.io/examples)** | Zoomable gallery of cloud, C4, data pipeline, and microservice architecture maps |
-| **[roadmap.sh — System Design](https://roadmap.sh/system-design)** · **[Software Architect](https://roadmap.sh/software-architect)** | Interactive, pannable/zoomable visual roadmaps linking into each concept |
-| **[Structurizr DSL Playground](https://playground.structurizr.com/)** ([C4 Model](https://c4model.com/) · [DSL Docs](https://docs.structurizr.com/dsl)) | Multi-level zoomable C4 diagrams (Context, Container, Component views) |
-| **[System Design Simulator](https://systemdesignsimulator.org/)** | Free interactive browser canvas to zoom, pan, and simulate distributed architectures |
-| **[GitDiagram](https://gitdiagram.com/)** ([Repo](https://github.com/ahmedkhaleel2004/gitdiagram)) | Generates interactive, zoomable architecture diagrams for any public GitHub repo |
-| **[draw.io / diagrams.net](https://app.diagrams.net/)** ([Templates](https://www.drawio.com/blog/templates) · [Examples](https://github.com/jgraph/drawio-diagrams)) | Infinite zoomable canvas with open-source cloud, UML, and C4 templates |
-| **[Excalidraw Libraries](https://libraries.excalidraw.com/)** · **[D2 Playground](https://play.d2lang.com/)** | Infinite whiteboard libraries and zoomable SVG diagram-as-code playground |
-
-### Official Cloud Reference Architecture Centers
-
-| Provider | Reference Hubs |
-| :--- | :--- |
-| **AWS** | [AWS Architecture Center](https://aws.amazon.com/architecture/) · [Reference Architecture Diagrams](https://docs.aws.amazon.com/reference-architecture-diagrams/) · [Well-Architected Framework](https://aws.amazon.com/architecture/well-architected/) · [Architecture Icons](https://aws.amazon.com/architecture/icons/) |
-| **Azure** | [Browse Azure Architectures](https://learn.microsoft.com/en-us/azure/architecture/browse/) · [Microservices on AKS](https://learn.microsoft.com/en-us/azure/architecture/reference-architectures/containers/aks-microservices/aks-microservices) · [Baseline Foundry Chat](https://learn.microsoft.com/en-us/azure/architecture/ai-ml/architecture/baseline-microsoft-foundry-chat) |
-| **Google Cloud** | [Google Cloud Architecture Center](https://cloud.google.com/architecture) · [Architecture Framework](https://cloud.google.com/architecture/framework) |
-
-### End-to-End Case Studies & Open-Source Libraries
-
-- **End-to-End Case Studies ([Hello Interview](https://www.hellointerview.com/learn/system-design/in-a-hurry/introduction)):** [Payment System (Stripe)](https://www.hellointerview.com/learn/system-design/problem-breakdowns/payment-system) · [Ticketmaster](https://www.hellointerview.com/learn/system-design/problem-breakdowns/ticketmaster) · [Distributed Rate Limiter](https://www.hellointerview.com/learn/system-design/problem-breakdowns/distributed-rate-limiter) · [WhatsApp](https://www.hellointerview.com/learn/system-design/problem-breakdowns/whatsapp) · [Notification System](https://www.hellointerview.com/learn/system-design/problem-breakdowns/notification-system) · [YouTube](https://www.hellointerview.com/learn/system-design/problem-breakdowns/youtube) · [Uber](https://www.hellointerview.com/learn/system-design/problem-breakdowns/uber) · [Distributed Cache](https://www.hellointerview.com/learn/system-design/problem-breakdowns/distributed-cache) · [Job Scheduler](https://www.hellointerview.com/learn/system-design/problem-breakdowns/job-scheduler)
-- **Visual Guides & Animations:** [ByteByteGo — system-design-101](https://github.com/ByteByteGoHq/system-design-101) ([Blueprint](https://github.com/ByteByteGoHq/system-design-101/blob/main/data/guides/system-design-blueprint-the-ultimate-guide.md) · [Cheat Sheet](https://github.com/ByteByteGoHq/system-design-101/blob/main/data/guides/a-cheat-sheet-for-system-designs.md) · [Guides](https://bytebytego.com/guides)) · [AlgoMaster.io](https://algomaster.io/learn/system-design/course-introduction) ([awesome-system-design-resources](https://github.com/ashishps1/awesome-system-design-resources)) · [System Design One](https://systemdesign.one/) ([Slack](https://systemdesign.one/slack-architecture/) · [URL Shortener](https://systemdesign.one/url-shortening-system-design/))
-- **Foundational Open-Source References:** [system-design-primer](https://github.com/donnemartin/system-design-primer) · [awesome-scalability](https://github.com/binhnguyennus/awesome-scalability) · [karanpratapsingh/system-design](https://github.com/karanpratapsingh/system-design) · [Martin Fowler — Architecture](https://martinfowler.com/architecture/) · [Architecture Notes](https://architecturenotes.co/)
+- **[donnemartin/system-design-primer](https://github.com/donnemartin/system-design-primer)** — Primary open-source reference covering scalable system design fundamentals, visual architecture diagrams (including editable `.graffle` sources), worked end-to-end case studies (`twitter`, `pastebin`, `web_crawler`, `mint`, `social_graph`, `sales_rank`, `query_cache`, `scaling_aws`), object-oriented design solutions, and Anki flash cards.
 
 ---
 

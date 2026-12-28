@@ -142,33 +142,7 @@ Xin chào, tôi là **Điền Văn Công** (`@rambaldi9x`) — **Software Engine
 
 ## Nguồn Tham khảo Kiến trúc & System Design
 
-*Tổng hợp các nền tảng thật, hỗ trợ xem trực quan và phóng to/thu nhỏ (pan/zoom) cùng trung tâm kiến trúc tham chiếu chính thức từ các hãng cloud (mở trực tiếp trên nền tảng gốc, không tự dựng giả định):*
-
-### Nền tảng Tương tác & Zoom Sơ đồ
-
-| Nền tảng | Có thể xem & zoom gì |
-| :--- | :--- |
-| **[Eraser.io — Examples](https://www.eraser.io/examples)** | Thư viện sơ đồ kiến trúc cloud, C4, data pipeline, microservices trên canvas phóng to/thu nhỏ |
-| **[roadmap.sh — System Design](https://roadmap.sh/system-design)** · **[Software Architect](https://roadmap.sh/software-architect)** | Lộ trình trực quan tương tác, kéo/zoom toàn cảnh và bấm vào từng chủ đề |
-| **[Structurizr DSL Playground](https://playground.structurizr.com/)** ([C4 Model](https://c4model.com/) · [DSL Docs](https://docs.structurizr.com/dsl)) | Sơ đồ C4 đa tầng có thể zoom xuyên suốt Context, Container và Component |
-| **[System Design Simulator](https://systemdesignsimulator.org/)** | Canvas trình duyệt miễn phí để kéo, zoom và mô phỏng hệ thống phân tán |
-| **[GitDiagram](https://gitdiagram.com/)** ([Repo](https://github.com/ahmedkhaleel2004/gitdiagram)) | Tạo sơ đồ kiến trúc tương tác, zoom được cho bất kỳ repo GitHub công khai nào |
-| **[draw.io / diagrams.net](https://app.diagrams.net/)** ([Templates](https://www.drawio.com/blog/templates) · [Examples](https://github.com/jgraph/drawio-diagrams)) | Canvas vô hạn, hỗ trợ mẫu kiến trúc cloud, UML và C4 mã nguồn mở |
-| **[Excalidraw Libraries](https://libraries.excalidraw.com/)** · **[D2 Playground](https://play.d2lang.com/)** | Thư viện whiteboard vô hạn và sân chơi diagram-as-code xuất SVG zoom sắc nét |
-
-### Trung tâm Kiến trúc Tham chiếu Chính thức từ Cloud
-
-| Hãng Cloud | Trung tâm Tham chiếu |
-| :--- | :--- |
-| **AWS** | [AWS Architecture Center](https://aws.amazon.com/architecture/) · [Reference Architecture Diagrams](https://docs.aws.amazon.com/reference-architecture-diagrams/) · [Well-Architected Framework](https://aws.amazon.com/architecture/well-architected/) · [Architecture Icons](https://aws.amazon.com/architecture/icons/) |
-| **Azure** | [Browse Azure Architectures](https://learn.microsoft.com/en-us/azure/architecture/browse/) · [Microservices on AKS](https://learn.microsoft.com/en-us/azure/architecture/reference-architectures/containers/aks-microservices/aks-microservices) · [Baseline Foundry Chat](https://learn.microsoft.com/en-us/azure/architecture/ai-ml/architecture/baseline-microsoft-foundry-chat) |
-| **Google Cloud** | [Google Cloud Architecture Center](https://cloud.google.com/architecture) · [Architecture Framework](https://cloud.google.com/architecture/framework) |
-
-### Case Study End-to-End & Kho Tài liệu Mã nguồn Mở
-
-- **Case Study End-to-End ([Hello Interview](https://www.hellointerview.com/learn/system-design/in-a-hurry/introduction)):** [Payment System (Stripe)](https://www.hellointerview.com/learn/system-design/problem-breakdowns/payment-system) · [Ticketmaster](https://www.hellointerview.com/learn/system-design/problem-breakdowns/ticketmaster) · [Distributed Rate Limiter](https://www.hellointerview.com/learn/system-design/problem-breakdowns/distributed-rate-limiter) · [WhatsApp](https://www.hellointerview.com/learn/system-design/problem-breakdowns/whatsapp) · [Notification System](https://www.hellointerview.com/learn/system-design/problem-breakdowns/notification-system) · [YouTube](https://www.hellointerview.com/learn/system-design/problem-breakdowns/youtube) · [Uber](https://www.hellointerview.com/learn/system-design/problem-breakdowns/uber) · [Distributed Cache](https://www.hellointerview.com/learn/system-design/problem-breakdowns/distributed-cache) · [Job Scheduler](https://www.hellointerview.com/learn/system-design/problem-breakdowns/job-scheduler)
-- **Hướng dẫn Trực quan & Hoạt ảnh:** [ByteByteGo — system-design-101](https://github.com/ByteByteGoHq/system-design-101) ([Blueprint](https://github.com/ByteByteGoHq/system-design-101/blob/main/data/guides/system-design-blueprint-the-ultimate-guide.md) · [Cheat Sheet](https://github.com/ByteByteGoHq/system-design-101/blob/main/data/guides/a-cheat-sheet-for-system-designs.md) · [Guides](https://bytebytego.com/guides)) · [AlgoMaster.io](https://algomaster.io/learn/system-design/course-introduction) ([awesome-system-design-resources](https://github.com/ashishps1/awesome-system-design-resources)) · [System Design One](https://systemdesign.one/) ([Slack](https://systemdesign.one/slack-architecture/) · [URL Shortener](https://systemdesign.one/url-shortening-system-design/))
-- **Tài liệu Nền tảng Mã nguồn Mở:** [system-design-primer](https://github.com/donnemartin/system-design-primer) · [awesome-scalability](https://github.com/binhnguyennus/awesome-scalability) · [karanpratapsingh/system-design](https://github.com/karanpratapsingh/system-design) · [Martin Fowler — Architecture](https://martinfowler.com/architecture/) · [Architecture Notes](https://architecturenotes.co/)
+- **[donnemartin/system-design-primer](https://github.com/donnemartin/system-design-primer)** — Tài liệu tham khảo mã nguồn mở tổng hợp nền tảng thiết kế hệ thống quy mô lớn, sơ đồ kiến trúc trực quan (kèm file gốc `.graffle` chỉnh sửa/phóng to được), các case study end-to-end hoàn chỉnh (`twitter`, `pastebin`, `web_crawler`, `mint`, `social_graph`, `sales_rank`, `query_cache`, `scaling_aws`), bài tập thiết kế hướng đối tượng (OOD) và bộ thẻ Anki.
 
 ---
 
