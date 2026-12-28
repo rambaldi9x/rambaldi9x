@@ -140,6 +140,35 @@ Xin chào, tôi là **Điền Văn Công** (`@rambaldi9x`) — **Software Engine
 
 ---
 
+## Bản thiết kế Hệ thống End-to-End (System Design Blueprints)
+
+*Bộ tài liệu kiến trúc production chuyên sâu, độc lập với các repo công khai — trình bày đầy đủ SLO, ước lượng tải (capacity math), sơ đồ kiến trúc & sequence, máy trạng thái, lược đồ SQL/CQL/Lua, ma trận lỗi, bảo mật và phân tích đánh đổi.*
+
+<div align="center">
+  <a href="./docs/system-designs/README.md">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/system-designs-overview-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/system-designs-overview-light.svg" />
+      <img width="100%" src="./assets/system-designs-overview-light.svg" alt="Kiến trúc tham chiếu End-to-End" />
+    </picture>
+  </a>
+</div>
+
+<br/>
+
+| # | Bản thiết kế (Tài liệu chi tiết) | Mẫu kiến trúc & Cơ chế cốt lõi | Quy mô / Mục tiêu SLO |
+| :-: | :--- | :--- | :--- |
+| **01** | **[Payment Processing & Double-Entry Ledger](./docs/system-designs/01-payment-ledger-platform.md)** | Idempotency state machine · Sổ cái kép bất biến · Outbox + Debezium CDC · Saga · Đối soát 3 bên | `5K TPS` · `99.99%` · `0` lệch sổ |
+| **02** | **[High-Concurrency Flash-Sale & Seat Booking](./docs/system-designs/02-high-concurrency-booking.md)** | Virtual Waiting Room · Redis Lua giữ chỗ nguyên tử + TTL · Fencing token · CAS PostgreSQL · Expiry sweeper | `100K+` hàng đợi · `p99 < 150ms` · `0` oversell |
+| **03** | **[Global Distributed Rate Limiter & API Gateway](./docs/system-designs/03-distributed-rate-limiter.md)** | Token Bucket & Sliding Window · Redis Cluster Lua (`{hash_tags}`) + `EVALSHA` · L1+L2 · Fail-open/closed | `1M+ RPS` · `p99 < 3ms` chi phí |
+| **04** | **[Real-Time Chat & Multi-Device Presence](./docs/system-designs/04-realtime-chat-presence.md)** | Stateful WebSocket Gateway · Redis Set sessions · Hybrid fan-out · ScyllaDB bucketed · Cursor sync | `10M` WS · `p99 < 100ms` gửi nhận |
+| **05** | **[Multi-Channel Event-Driven Notification Hub](./docs/system-designs/05-event-driven-notification.md)** | Tách ưu tiên (`P0/P1/P2`) · Giờ yên lặng & chống spam · Circuit breaker · Webhook HMAC · Retry/DLQ | `50K msg/s` · `P0 < 2s p99` |
+| **06** | **[Enterprise AI-Native Hybrid RAG & Search](./docs/system-designs/06-ai-hybrid-rag-platform.md)** | Semantic cache · Hybrid BM25 + HNSW + RRF · Rerank · ACL pre-filter · SLM/Frontier router + FinOps | `1K QPS` · `TTFT < 800ms` |
+
+> Xem **[Mục lục tổng & Ma trận mẫu kiến trúc liên hệ thống →](./docs/system-designs/README.md)**
+
+---
+
 ## Phạm vi Công việc & Hệ thống Thực tế
 
 *Phần lớn mã nguồn lõi, bản thiết kế kiến trúc và hệ thống production được triển khai trong môi trường riêng tư (private). Dưới đây là các nhóm bài toán và phạm vi kỹ thuật trọng tâm:*

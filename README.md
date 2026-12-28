@@ -140,6 +140,35 @@ A snapshot of technologies based on production readiness and architectural fit:
 
 ---
 
+## End-to-End System Design Blueprints
+
+*Comprehensive, vendor-neutral production architecture blueprints covering SLOs, capacity math, component & sequence diagrams, state machines, SQL/CQL/Lua implementations, failure matrices, security, and trade-offs — independent of any public repository.*
+
+<div align="center">
+  <a href="./docs/system-designs/README.md">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/system-designs-overview-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/system-designs-overview-light.svg" />
+      <img width="100%" src="./assets/system-designs-overview-light.svg" alt="End-to-End Production Reference Topology" />
+    </picture>
+  </a>
+</div>
+
+<br/>
+
+| # | Blueprint | Core Patterns & Mechanisms | Scale / SLO Target |
+| :-: | :--- | :--- | :--- |
+| **01** | **[Payment Processing & Double-Entry Ledger](./docs/system-designs/01-payment-ledger-platform.md)** | Idempotency state machine · Immutable ledger · Transactional Outbox + CDC · Orchestration Saga · 3-way reconciliation | `5K TPS` · `99.99%` · `0` drift |
+| **02** | **[High-Concurrency Flash-Sale & Seat Booking](./docs/system-designs/02-high-concurrency-booking.md)** | Virtual Waiting Room · Atomic Redis Lua hold + TTL · Fencing tokens · PostgreSQL CAS guard · Expiry sweeper | `100K+` queue · `p99 < 150ms` · `0` oversell |
+| **03** | **[Global Distributed Rate Limiter & API Gateway](./docs/system-designs/03-distributed-rate-limiter.md)** | Token Bucket & Sliding Window · Redis Cluster Lua (`{hash_tags}`) + `EVALSHA` · L1+L2 hybrid · Fail-open/closed | `1M+ RPS` · `p99 < 3ms` overhead |
+| **04** | **[Real-Time Chat & Multi-Device Presence](./docs/system-designs/04-realtime-chat-presence.md)** | Stateful WebSocket Gateway · Redis Set sessions · Hybrid fan-out · ScyllaDB bucketed schema · Cursor sync | `10M` WS · `p99 < 100ms` delivery |
+| **05** | **[Multi-Channel Event-Driven Notification Hub](./docs/system-designs/05-event-driven-notification.md)** | Priority isolation (`P0/P1/P2`) · Quiet hours & freq cap · Provider circuit breaker · HMAC webhooks · Retry/DLQ | `50K msg/s` · `P0 < 2s p99` |
+| **06** | **[Enterprise AI-Native Hybrid RAG & Search](./docs/system-designs/06-ai-hybrid-rag-platform.md)** | Semantic cache · Hybrid BM25 + HNSW + RRF · Cross-encoder rerank · Pre-filter ACL · SLM/Frontier router + FinOps | `1K QPS` · `TTFT < 800ms` |
+
+> Explore the **[Master Index & Cross-System Pattern Matrix →](./docs/system-designs/README.md)**
+
+---
+
 ## Private & Production Engineering Scope
 
 *Most core engineering work, architecture blueprints, and production systems I build live in private environments. Below is the high-level scope of domains and problems I focus on:*
