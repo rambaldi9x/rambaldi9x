@@ -140,32 +140,35 @@ A snapshot of technologies based on production readiness and architectural fit:
 
 ---
 
-## End-to-End System Design Blueprints
+## Architecture & System Design References
 
-*Comprehensive, vendor-neutral production architecture blueprints covering SLOs, capacity math, component & sequence diagrams, state machines, SQL/CQL/Lua implementations, failure matrices, security, and trade-offs — independent of any public repository.*
+*Curated real-world platforms, interactive/zoomable diagram canvases, and official cloud reference architecture centers (no fabricated diagrams — all links open directly on the original platforms):*
 
-<div align="center">
-  <a href="./docs/system-designs/README.md">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/system-designs-overview-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/system-designs-overview-light.svg" />
-      <img width="100%" src="./assets/system-designs-overview-light.svg" alt="End-to-End Production Reference Topology" />
-    </picture>
-  </a>
-</div>
+### Interactive & Zoomable Architecture Platforms
 
-<br/>
+| Platform | What You Can View & Zoom |
+| :--- | :--- |
+| **[Eraser.io — Examples](https://www.eraser.io/examples)** | Zoomable gallery of cloud, C4, data pipeline, and microservice architecture maps |
+| **[roadmap.sh — System Design](https://roadmap.sh/system-design)** · **[Software Architect](https://roadmap.sh/software-architect)** | Interactive, pannable/zoomable visual roadmaps linking into each concept |
+| **[Structurizr DSL Playground](https://playground.structurizr.com/)** ([C4 Model](https://c4model.com/) · [DSL Docs](https://docs.structurizr.com/dsl)) | Multi-level zoomable C4 diagrams (Context, Container, Component views) |
+| **[System Design Simulator](https://systemdesignsimulator.org/)** | Free interactive browser canvas to zoom, pan, and simulate distributed architectures |
+| **[GitDiagram](https://gitdiagram.com/)** ([Repo](https://github.com/ahmedkhaleel2004/gitdiagram)) | Generates interactive, zoomable architecture diagrams for any public GitHub repo |
+| **[draw.io / diagrams.net](https://app.diagrams.net/)** ([Templates](https://www.drawio.com/blog/templates) · [Examples](https://github.com/jgraph/drawio-diagrams)) | Infinite zoomable canvas with open-source cloud, UML, and C4 templates |
+| **[Excalidraw Libraries](https://libraries.excalidraw.com/)** · **[D2 Playground](https://play.d2lang.com/)** | Infinite whiteboard libraries and zoomable SVG diagram-as-code playground |
 
-| # | Blueprint | Core Patterns & Mechanisms | Scale / SLO Target |
-| :-: | :--- | :--- | :--- |
-| **01** | **[Payment Processing & Double-Entry Ledger](./docs/system-designs/01-payment-ledger-platform.md)** | Idempotency state machine · Immutable ledger · Transactional Outbox + CDC · Orchestration Saga · 3-way reconciliation | `5K TPS` · `99.99%` · `0` drift |
-| **02** | **[High-Concurrency Flash-Sale & Seat Booking](./docs/system-designs/02-high-concurrency-booking.md)** | Virtual Waiting Room · Atomic Redis Lua hold + TTL · Fencing tokens · PostgreSQL CAS guard · Expiry sweeper | `100K+` queue · `p99 < 150ms` · `0` oversell |
-| **03** | **[Global Distributed Rate Limiter & API Gateway](./docs/system-designs/03-distributed-rate-limiter.md)** | Token Bucket & Sliding Window · Redis Cluster Lua (`{hash_tags}`) + `EVALSHA` · L1+L2 hybrid · Fail-open/closed | `1M+ RPS` · `p99 < 3ms` overhead |
-| **04** | **[Real-Time Chat & Multi-Device Presence](./docs/system-designs/04-realtime-chat-presence.md)** | Stateful WebSocket Gateway · Redis Set sessions · Hybrid fan-out · ScyllaDB bucketed schema · Cursor sync | `10M` WS · `p99 < 100ms` delivery |
-| **05** | **[Multi-Channel Event-Driven Notification Hub](./docs/system-designs/05-event-driven-notification.md)** | Priority isolation (`P0/P1/P2`) · Quiet hours & freq cap · Provider circuit breaker · HMAC webhooks · Retry/DLQ | `50K msg/s` · `P0 < 2s p99` |
-| **06** | **[Enterprise AI-Native Hybrid RAG & Search](./docs/system-designs/06-ai-hybrid-rag-platform.md)** | Semantic cache · Hybrid BM25 + HNSW + RRF · Cross-encoder rerank · Pre-filter ACL · SLM/Frontier router + FinOps | `1K QPS` · `TTFT < 800ms` |
+### Official Cloud Reference Architecture Centers
 
-> Explore the **[Master Index & Cross-System Pattern Matrix →](./docs/system-designs/README.md)**
+| Provider | Reference Hubs |
+| :--- | :--- |
+| **AWS** | [AWS Architecture Center](https://aws.amazon.com/architecture/) · [Reference Architecture Diagrams](https://docs.aws.amazon.com/reference-architecture-diagrams/) · [Well-Architected Framework](https://aws.amazon.com/architecture/well-architected/) · [Architecture Icons](https://aws.amazon.com/architecture/icons/) |
+| **Azure** | [Browse Azure Architectures](https://learn.microsoft.com/en-us/azure/architecture/browse/) · [Microservices on AKS](https://learn.microsoft.com/en-us/azure/architecture/reference-architectures/containers/aks-microservices/aks-microservices) · [Baseline Foundry Chat](https://learn.microsoft.com/en-us/azure/architecture/ai-ml/architecture/baseline-microsoft-foundry-chat) |
+| **Google Cloud** | [Google Cloud Architecture Center](https://cloud.google.com/architecture) · [Architecture Framework](https://cloud.google.com/architecture/framework) |
+
+### End-to-End Case Studies & Open-Source Libraries
+
+- **End-to-End Case Studies ([Hello Interview](https://www.hellointerview.com/learn/system-design/in-a-hurry/introduction)):** [Payment System (Stripe)](https://www.hellointerview.com/learn/system-design/problem-breakdowns/payment-system) · [Ticketmaster](https://www.hellointerview.com/learn/system-design/problem-breakdowns/ticketmaster) · [Distributed Rate Limiter](https://www.hellointerview.com/learn/system-design/problem-breakdowns/distributed-rate-limiter) · [WhatsApp](https://www.hellointerview.com/learn/system-design/problem-breakdowns/whatsapp) · [Notification System](https://www.hellointerview.com/learn/system-design/problem-breakdowns/notification-system) · [YouTube](https://www.hellointerview.com/learn/system-design/problem-breakdowns/youtube) · [Uber](https://www.hellointerview.com/learn/system-design/problem-breakdowns/uber) · [Distributed Cache](https://www.hellointerview.com/learn/system-design/problem-breakdowns/distributed-cache) · [Job Scheduler](https://www.hellointerview.com/learn/system-design/problem-breakdowns/job-scheduler)
+- **Visual Guides & Animations:** [ByteByteGo — system-design-101](https://github.com/ByteByteGoHq/system-design-101) ([Blueprint](https://github.com/ByteByteGoHq/system-design-101/blob/main/data/guides/system-design-blueprint-the-ultimate-guide.md) · [Cheat Sheet](https://github.com/ByteByteGoHq/system-design-101/blob/main/data/guides/a-cheat-sheet-for-system-designs.md) · [Guides](https://bytebytego.com/guides)) · [AlgoMaster.io](https://algomaster.io/learn/system-design/course-introduction) ([awesome-system-design-resources](https://github.com/ashishps1/awesome-system-design-resources)) · [System Design One](https://systemdesign.one/) ([Slack](https://systemdesign.one/slack-architecture/) · [URL Shortener](https://systemdesign.one/url-shortening-system-design/))
+- **Foundational Open-Source References:** [system-design-primer](https://github.com/donnemartin/system-design-primer) · [awesome-scalability](https://github.com/binhnguyennus/awesome-scalability) · [karanpratapsingh/system-design](https://github.com/karanpratapsingh/system-design) · [Martin Fowler — Architecture](https://martinfowler.com/architecture/) · [Architecture Notes](https://architecturenotes.co/)
 
 ---
 

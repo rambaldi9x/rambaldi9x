@@ -140,32 +140,35 @@ Xin chào, tôi là **Điền Văn Công** (`@rambaldi9x`) — **Software Engine
 
 ---
 
-## Bản thiết kế Hệ thống End-to-End (System Design Blueprints)
+## Nguồn Tham khảo Kiến trúc & System Design
 
-*Bộ tài liệu kiến trúc production chuyên sâu, độc lập với các repo công khai — trình bày đầy đủ SLO, ước lượng tải (capacity math), sơ đồ kiến trúc & sequence, máy trạng thái, lược đồ SQL/CQL/Lua, ma trận lỗi, bảo mật và phân tích đánh đổi.*
+*Tổng hợp các nền tảng thật, hỗ trợ xem trực quan và phóng to/thu nhỏ (pan/zoom) cùng trung tâm kiến trúc tham chiếu chính thức từ các hãng cloud (mở trực tiếp trên nền tảng gốc, không tự dựng giả định):*
 
-<div align="center">
-  <a href="./docs/system-designs/README.md">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/system-designs-overview-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/system-designs-overview-light.svg" />
-      <img width="100%" src="./assets/system-designs-overview-light.svg" alt="Kiến trúc tham chiếu End-to-End" />
-    </picture>
-  </a>
-</div>
+### Nền tảng Tương tác & Zoom Sơ đồ
 
-<br/>
+| Nền tảng | Có thể xem & zoom gì |
+| :--- | :--- |
+| **[Eraser.io — Examples](https://www.eraser.io/examples)** | Thư viện sơ đồ kiến trúc cloud, C4, data pipeline, microservices trên canvas phóng to/thu nhỏ |
+| **[roadmap.sh — System Design](https://roadmap.sh/system-design)** · **[Software Architect](https://roadmap.sh/software-architect)** | Lộ trình trực quan tương tác, kéo/zoom toàn cảnh và bấm vào từng chủ đề |
+| **[Structurizr DSL Playground](https://playground.structurizr.com/)** ([C4 Model](https://c4model.com/) · [DSL Docs](https://docs.structurizr.com/dsl)) | Sơ đồ C4 đa tầng có thể zoom xuyên suốt Context, Container và Component |
+| **[System Design Simulator](https://systemdesignsimulator.org/)** | Canvas trình duyệt miễn phí để kéo, zoom và mô phỏng hệ thống phân tán |
+| **[GitDiagram](https://gitdiagram.com/)** ([Repo](https://github.com/ahmedkhaleel2004/gitdiagram)) | Tạo sơ đồ kiến trúc tương tác, zoom được cho bất kỳ repo GitHub công khai nào |
+| **[draw.io / diagrams.net](https://app.diagrams.net/)** ([Templates](https://www.drawio.com/blog/templates) · [Examples](https://github.com/jgraph/drawio-diagrams)) | Canvas vô hạn, hỗ trợ mẫu kiến trúc cloud, UML và C4 mã nguồn mở |
+| **[Excalidraw Libraries](https://libraries.excalidraw.com/)** · **[D2 Playground](https://play.d2lang.com/)** | Thư viện whiteboard vô hạn và sân chơi diagram-as-code xuất SVG zoom sắc nét |
 
-| # | Bản thiết kế (Tài liệu chi tiết) | Mẫu kiến trúc & Cơ chế cốt lõi | Quy mô / Mục tiêu SLO |
-| :-: | :--- | :--- | :--- |
-| **01** | **[Payment Processing & Double-Entry Ledger](./docs/system-designs/01-payment-ledger-platform.md)** | Idempotency state machine · Sổ cái kép bất biến · Outbox + Debezium CDC · Saga · Đối soát 3 bên | `5K TPS` · `99.99%` · `0` lệch sổ |
-| **02** | **[High-Concurrency Flash-Sale & Seat Booking](./docs/system-designs/02-high-concurrency-booking.md)** | Virtual Waiting Room · Redis Lua giữ chỗ nguyên tử + TTL · Fencing token · CAS PostgreSQL · Expiry sweeper | `100K+` hàng đợi · `p99 < 150ms` · `0` oversell |
-| **03** | **[Global Distributed Rate Limiter & API Gateway](./docs/system-designs/03-distributed-rate-limiter.md)** | Token Bucket & Sliding Window · Redis Cluster Lua (`{hash_tags}`) + `EVALSHA` · L1+L2 · Fail-open/closed | `1M+ RPS` · `p99 < 3ms` chi phí |
-| **04** | **[Real-Time Chat & Multi-Device Presence](./docs/system-designs/04-realtime-chat-presence.md)** | Stateful WebSocket Gateway · Redis Set sessions · Hybrid fan-out · ScyllaDB bucketed · Cursor sync | `10M` WS · `p99 < 100ms` gửi nhận |
-| **05** | **[Multi-Channel Event-Driven Notification Hub](./docs/system-designs/05-event-driven-notification.md)** | Tách ưu tiên (`P0/P1/P2`) · Giờ yên lặng & chống spam · Circuit breaker · Webhook HMAC · Retry/DLQ | `50K msg/s` · `P0 < 2s p99` |
-| **06** | **[Enterprise AI-Native Hybrid RAG & Search](./docs/system-designs/06-ai-hybrid-rag-platform.md)** | Semantic cache · Hybrid BM25 + HNSW + RRF · Rerank · ACL pre-filter · SLM/Frontier router + FinOps | `1K QPS` · `TTFT < 800ms` |
+### Trung tâm Kiến trúc Tham chiếu Chính thức từ Cloud
 
-> Xem **[Mục lục tổng & Ma trận mẫu kiến trúc liên hệ thống →](./docs/system-designs/README.md)**
+| Hãng Cloud | Trung tâm Tham chiếu |
+| :--- | :--- |
+| **AWS** | [AWS Architecture Center](https://aws.amazon.com/architecture/) · [Reference Architecture Diagrams](https://docs.aws.amazon.com/reference-architecture-diagrams/) · [Well-Architected Framework](https://aws.amazon.com/architecture/well-architected/) · [Architecture Icons](https://aws.amazon.com/architecture/icons/) |
+| **Azure** | [Browse Azure Architectures](https://learn.microsoft.com/en-us/azure/architecture/browse/) · [Microservices on AKS](https://learn.microsoft.com/en-us/azure/architecture/reference-architectures/containers/aks-microservices/aks-microservices) · [Baseline Foundry Chat](https://learn.microsoft.com/en-us/azure/architecture/ai-ml/architecture/baseline-microsoft-foundry-chat) |
+| **Google Cloud** | [Google Cloud Architecture Center](https://cloud.google.com/architecture) · [Architecture Framework](https://cloud.google.com/architecture/framework) |
+
+### Case Study End-to-End & Kho Tài liệu Mã nguồn Mở
+
+- **Case Study End-to-End ([Hello Interview](https://www.hellointerview.com/learn/system-design/in-a-hurry/introduction)):** [Payment System (Stripe)](https://www.hellointerview.com/learn/system-design/problem-breakdowns/payment-system) · [Ticketmaster](https://www.hellointerview.com/learn/system-design/problem-breakdowns/ticketmaster) · [Distributed Rate Limiter](https://www.hellointerview.com/learn/system-design/problem-breakdowns/distributed-rate-limiter) · [WhatsApp](https://www.hellointerview.com/learn/system-design/problem-breakdowns/whatsapp) · [Notification System](https://www.hellointerview.com/learn/system-design/problem-breakdowns/notification-system) · [YouTube](https://www.hellointerview.com/learn/system-design/problem-breakdowns/youtube) · [Uber](https://www.hellointerview.com/learn/system-design/problem-breakdowns/uber) · [Distributed Cache](https://www.hellointerview.com/learn/system-design/problem-breakdowns/distributed-cache) · [Job Scheduler](https://www.hellointerview.com/learn/system-design/problem-breakdowns/job-scheduler)
+- **Hướng dẫn Trực quan & Hoạt ảnh:** [ByteByteGo — system-design-101](https://github.com/ByteByteGoHq/system-design-101) ([Blueprint](https://github.com/ByteByteGoHq/system-design-101/blob/main/data/guides/system-design-blueprint-the-ultimate-guide.md) · [Cheat Sheet](https://github.com/ByteByteGoHq/system-design-101/blob/main/data/guides/a-cheat-sheet-for-system-designs.md) · [Guides](https://bytebytego.com/guides)) · [AlgoMaster.io](https://algomaster.io/learn/system-design/course-introduction) ([awesome-system-design-resources](https://github.com/ashishps1/awesome-system-design-resources)) · [System Design One](https://systemdesign.one/) ([Slack](https://systemdesign.one/slack-architecture/) · [URL Shortener](https://systemdesign.one/url-shortening-system-design/))
+- **Tài liệu Nền tảng Mã nguồn Mở:** [system-design-primer](https://github.com/donnemartin/system-design-primer) · [awesome-scalability](https://github.com/binhnguyennus/awesome-scalability) · [karanpratapsingh/system-design](https://github.com/karanpratapsingh/system-design) · [Martin Fowler — Architecture](https://martinfowler.com/architecture/) · [Architecture Notes](https://architecturenotes.co/)
 
 ---
 
