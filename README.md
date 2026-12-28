@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Header Banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:0284C7&height=190&section=header&text=rambaldi9x&fontSize=48&fontColor=F8FAFC&fontAlignY=38&desc=Software%20Engineer%20%7C%20Solutions%20Architect%20%7C%20Backend%20%26%20Distributed%20Systems&descSize=16&descColor=CBD5E1&descAlignY=62&animation=fadeIn" alt="rambaldi9x Header Banner" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:0284C7&height=190&section=header&text=Dien%20Van%20Cong&fontSize=46&fontColor=F8FAFC&fontAlignY=38&desc=Software%20Engineer%20%7C%20Solutions%20Architect%20%7C%20Backend%20%26%20Distributed%20Systems&descSize=16&descColor=CBD5E1&descAlignY=62&animation=fadeIn" alt="Dien Van Cong Header Banner" />
 
 <!-- Dynamic Typing Subtitle -->
 <a href="https://github.com/rambaldi9x">
@@ -24,7 +24,7 @@
 
 ## 👨‍💻 About Me
 
-I am **@rambaldi9x**, a **Software Engineer & Solutions Architect** focused on building reliable backend services, event-driven systems, and containerized full-stack platforms centered on the **Java / Spring Boot** ecosystem.
+I am **Dien Van Cong** (`@rambaldi9x`), a **Software Engineer & Solutions Architect** focused on building reliable backend services, event-driven systems, and containerized full-stack platforms centered on the **Java / Spring Boot** ecosystem.
 
 - 🏛️ **Architecture Focus:** Clean Architecture, Domain-Driven Design (DDD), RESTful APIs, Microservices, Event-Driven Systems, and Security-by-Design.
 - ⚙️ **Core Engineering:** Java 21, Spring Boot 3, PostgreSQL, Redis, Apache Kafka (KRaft), Docker, Nginx, Python automation, and modern SPA frontends.
